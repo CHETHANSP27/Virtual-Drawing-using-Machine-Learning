@@ -3,15 +3,15 @@ import cv2
 import numpy as np
 import time
 
-#contants
-ml = 150
-max_x, max_y = 250+ml, 50
-curr_tool = "select tool"
-time_init = True
-rad = 40
-var_inits = False
-thick = 4
-prevx, prevy = 0,0
+# #contants
+# ml = 150
+# max_x, max_y = 250+ml, 50
+# curr_tool = "select tool"
+# time_init = True
+# rad = 40
+# var_inits = False
+# thick = 4
+# prevx, prevy = 0,0
 
 #get tools function
 def getTool(x):
@@ -38,17 +38,17 @@ def index_raised(yi, y9):
 
 
 
-hands = mp.solutions.hands
-hand_landmark = hands.Hands(min_detection_confidence=0.6, min_tracking_confidence=0.6, max_num_hands=1)
-draw = mp.solutions.drawing_utils
+# hands = mp.solutions.hands
+# hand_landmark = hands.Hands(min_detection_confidence=0.6, min_tracking_confidence=0.6, max_num_hands=1)
+# draw = mp.solutions.drawing_utils
 
 
-# drawing tools
-tools = cv2.imread("tools.png")
-tools = tools.astype('uint8')
+# # drawing tools
+# tools = cv2.imread("tools.png")
+# tools = tools.astype('uint8')
 
-mask = np.ones((480, 640))*255
-mask = mask.astype('uint8')
+# mask = np.ones((480, 640))*255
+# mask = mask.astype('uint8')
 '''
 tools = np.zeros((max_y+5, max_x+5, 3), dtype="uint8")
 cv2.rectangle(tools, (0,0), (max_x, max_y), (0,0,255), 2)
